@@ -10,10 +10,10 @@ export const siteConfig: SiteConfig = {
 	title: "3K1YON's Blog",
 
 	// 站点副标题
-	subtitle: "养茜特菈莉的小窝~",
+	subtitle: "和Momoka一起弹吉他~",
 
 	// 站点 URL
-	site_url: "https://firefly.cuteleaf.cn",
+	site_url: "https://bit7428.github.io",
 
 	// 站点描述
 	description:
@@ -21,9 +21,11 @@ export const siteConfig: SiteConfig = {
 
 	// 站点关键词
 	keywords: [
-		"Genshin Inpact",
-		"mihoyo",
-		"Citlali",
+		"Girls Band Cry",
+		"Togenashi Togeari",
+		"Kawaragi Momoka",
+		"Momoka",
+		"河原木桃香",
 		"3K1YON",
 		"Personal Blog",
 	],
@@ -31,7 +33,8 @@ export const siteConfig: SiteConfig = {
 	// 主题色
 	themeColor: {
 		// 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
-		hue: 360,
+		// 248 对应河原木桃香电吉他的标志性蓝色（#0584da / #40a2f5）
+		hue: 248,
 		// 是否对访问者隐藏主题色选择器
 		fixed: true,
 		// 默认模式："light" 亮色，"dark" 暗色，"system" 跟随系统
@@ -73,11 +76,11 @@ export const siteConfig: SiteConfig = {
 		// 4. 网络图片: { type: "url", value: "https://example.com/logo.png", alt: "Logo" }
 		logo: {
 			type: "image",
-			value: "assets/images/firefly.png",
-			alt: "🍀",
+			value: "assets/images/momoka-logo.png",
+			alt: "Momoka",
 		},
 		// 导航栏标题
-		title: "Citlali is Best！",
+		title: "Momoka is Best！",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
 		widthFull: false,
 		// 导航菜单对齐方式，left：左对齐，center：居中
@@ -135,7 +138,7 @@ export const siteConfig: SiteConfig = {
 		// 番组计划页面开关，含追番、游戏、书籍和音乐，dev调试时只获取一页数据，build才会获取全部数据
 		bangumi: false,
 		// 相册页面开关
-		gallery: true,
+		gallery: false,
 	},
 
 	// 分类导航栏开关，在首页和归档页顶部显示分类快捷导航

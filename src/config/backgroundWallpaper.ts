@@ -40,27 +40,27 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 桌面背景图片（支持单张或多张随机）
 		// desktop: "assets/images/DesktopWallpaper/d1.avif",
 		desktop: [
-			"assets/images/DesktopWallpaper/d (1).avif",
-			"assets/images/DesktopWallpaper/d (2).avif",
-			"assets/images/DesktopWallpaper/d (4).avif",
-			"assets/images/DesktopWallpaper/d (7).avif",
-			"assets/images/DesktopWallpaper/d (8).avif",
-			"assets/images/DesktopWallpaper/d (9).avif",
-			"assets/images/DesktopWallpaper/d (12).avif",		
-			"assets/images/DesktopWallpaper/d (15).avif",
-			"assets/images/DesktopWallpaper/d (18).avif",
-			"assets/images/DesktopWallpaper/d (19).avif",
+			"assets/images/DesktopWallpaper/mmk-d1.webp",
+			"assets/images/DesktopWallpaper/mmk-d2.webp",
+			"assets/images/DesktopWallpaper/mmk-d3.webp",
+			"assets/images/DesktopWallpaper/mmk-d4.webp",
+			"assets/images/DesktopWallpaper/mmk-d5.webp",
+			"assets/images/DesktopWallpaper/mmk-d6.webp",
+			"assets/images/DesktopWallpaper/mmk-d7.webp",
+			"assets/images/DesktopWallpaper/mmk-d8.webp",
+			"assets/images/DesktopWallpaper/mmk-d9.webp",
 		],
 		// 移动背景图片（支持单张或多张随机）
 		// mobile: "assets/images/MobileWallpaper/m1.avif",
 		mobile: [
-			"assets/images/MobileWallpaper/C (1).jpeg",
-			"assets/images/MobileWallpaper/C (1).jpg",
-			"assets/images/MobileWallpaper/C (2).jpeg",
-			"assets/images/MobileWallpaper/C (2).jpg",
-			"assets/images/MobileWallpaper/C (3).jpeg",
-			"assets/images/MobileWallpaper/C (4).jpeg",
-			"assets/images/MobileWallpaper/C (5).jpeg",
+			"assets/images/MobileWallpaper/mmk-m1.webp",
+			"assets/images/MobileWallpaper/mmk-m2.webp",
+			"assets/images/MobileWallpaper/mmk-m3.webp",
+			"assets/images/MobileWallpaper/mmk-m4.webp",
+			"assets/images/MobileWallpaper/mmk-m5.webp",
+			"assets/images/MobileWallpaper/mmk-m6.webp",
+			"assets/images/MobileWallpaper/mmk-m7.webp",
+			"assets/images/MobileWallpaper/mmk-m8.webp",
 		],
 	},
 	// Banner模式特有配置
@@ -68,7 +68,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 图片位置
 		// 支持所有CSS object-position值，如: 'top', 'center', 'bottom', 'left top', 'right bottom', '25% 75%', '10px 20px'..
 		// 如果不知道怎么配置百分百之类的配置，推荐直接使用：'center'居中，'top'顶部居中，'bottom' 底部居中，'left'左侧居中，'right'右侧居中
-		position: "0% 20%",
+		position: "center 25%",
 
 		// 主页横幅文字
 		homeText: {
@@ -77,17 +77,16 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			// 是否允许用户通过控制面板切换横幅标题显示
 			switchable: true,
 			// 主页横幅主标题
-			title: "Citlali is a Homebody~",
+			title: "Momoka Rocks the Night~",
 			// 主页横幅主标题字体大小
 			titleSize: "3.8rem",
 			// 主页横幅副标题
 			subtitle: [
-				"Stars Align,My Heart is Thine",
-				"You're The Star,Light my dark",
-				"One Star, One Love, Only You",
-				"My Sky Shines with Your Starlight",
-				"I'll Hold You in My Heart",
-				"Till You're Ready to Hold Me in Yours",
+				"No matter what they say, just play it loud.",
+				"Even if it's empty space, our song reaches out.",
+				"Don't be quiet — raise your voice against the doubts.",
+				"Kawasaki nights, cold beer, and an electric guitar.",
+				"Togenashi Togeari — thorns and all, keep playing.",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",
@@ -120,9 +119,9 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			},
 			url: {
 				// 桌面端原始艺术品或艺术家页面的 URL 链接
-				desktop: "https://www.bilibili.com/video/BV12Vw2eqE1Z/?share_source=copy_web&vd_source=67b1af44d0268830cb30f9231afc0fda",
+				desktop: "",
 				// 移动端原始艺术品或艺术家页面的 URL 链接
-				mobile: "https://www.pixiv.net/users/42715864",
+				mobile: "",
 			},
 		},
 		// 横幅导航栏配置
